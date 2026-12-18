@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oups"
+version = "0.2.0"
+description = "Corrige et relance la dernière commande shell qui a échoué"
+requires-python = ">=3.8"
+readme = "README.md"
+
+[project.scripts]
+oups = "oups.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
